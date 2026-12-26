@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://steam023110-byte.github.io/pion-salon/sitemap.xml
