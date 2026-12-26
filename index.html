@@ -3,29 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Салон красоты PION: популярные женские стрижки, маникюр и уход за ресницами. Уютная атмосфера, опытные мастера, запись онлайн.">
+<meta name="description" content="Салон красоты PION — парикмахерская с женскими стрижками, маникюром и уходом за ресницами. Ищете, где постричься? Запишитесь онлайн или по телефону.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#fdf6f8">
-<title>PION — салон красоты: женские стрижки, маникюр, ресницы</title>
+<title>Салон красоты PION — парикмахерская: женские стрижки, маникюр, ресницы</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='%23FDEFF4' stroke='%23D2648A' stroke-width='2'/%3E%3Ccircle cx='24' cy='24' r='9' fill='%23D2648A'/%3E%3Ccircle cx='24' cy='24' r='3.4' fill='%23fff'/%3E%3C/svg%3E">
-<link rel="canonical" href="https://steam023110-byte.github.io/pion-salon/">
-<meta property="og:image" content="https://steam023110-byte.github.io/pion-salon/og-cover.jpg">
+<link rel="canonical" href="https://steam023110-byte.github.io/">
+<meta property="og:image" content="https://steam023110-byte.github.io/og-cover.jpg">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="PION — студия красоты">
-<meta property="og:title" content="PION — салон красоты: женские стрижки, маникюр, ресницы">
-<meta property="og:description" content="Уютный салон красоты: популярные женские стрижки, маникюр и уход за ресницами. Запись онлайн.">
+<meta property="og:title" content="Салон красоты PION — парикмахерская: женские стрижки, маникюр, ресницы">
+<meta property="og:description" content="Салон красоты и парикмахерская PION: женские стрижки, маникюр, уход за ресницами. Запись онлайн.">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="PION — салон красоты: женские стрижки, маникюр, ресницы">
-<meta name="twitter:description" content="Уютный салон красоты: популярные женские стрижки, маникюр и уход за ресницами. Запись онлайн.">
-<script type="application/ld+json">
+<meta name="twitter:title" content="Салон красоты PION — парикмахерская: женские стрижки, маникюр, ресницы">
+<meta name="twitter:description" content="Салон красоты и парикмахерская PION: женские стрижки, маникюр, уход за ресницами. Запись онлайн.">
+<script type="application/ld+json" id="ld-json">
 {
   "@context": "https://schema.org",
   "@type": "BeautySalon",
   "name": "PION",
   "description": "Студия красоты: популярные женские стрижки, маникюр и уход за ресницами.",
-  "url": "https://steam023110-byte.github.io/pion-salon/",
-  "image": "https://steam023110-byte.github.io/pion-salon/og-cover.jpg",
+  "url": "https://steam023110-byte.github.io/",
+  "image": "https://steam023110-byte.github.io/og-cover.jpg",
   "telephone": "+7 (999) 000-00-00",
   "priceRange": "₽₽",
   "address": {
@@ -212,6 +212,8 @@
   .master h3{font-size:1.2rem;margin-bottom:4px}
   .master .role{color:var(--rose-deep);font-size:.85rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
   .master p{color:var(--ink-soft);font-size:.92rem;margin-top:12px}
+  .master .services-line{font-size:.86rem;color:var(--ink-soft);margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);text-align:left;line-height:1.5}
+  .master .services-line b{color:var(--ink);font-weight:600}
   @media (max-width:760px){.masters{grid-template-columns:1fr;max-width:400px;margin:0 auto}}
 
   /* FAQ */
@@ -243,6 +245,7 @@
   footer a{color:var(--ink-soft)}
   footer a:hover{color:var(--rose-deep)}
   footer .small{text-align:center;font-size:.82rem;margin-top:26px;padding-top:20px;border-top:1px solid var(--blush)}
+  footer .footer-seo{font-size:.9rem;color:var(--ink-soft);margin:22px 0 0;max-width:820px}
 
   /* Modal */
   .modal-backdrop{position:fixed;inset:0;background:rgba(59,40,48,.5);backdrop-filter:blur(4px);z-index:100;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility .25s ease}
@@ -299,9 +302,9 @@
       <a href="#faq">Вопросы</a>
     </nav>
     <div class="header-cta">
-      <a class="phone-link" id="phoneLink" href="tel:+79990000000">
+      <a class="phone-link" id="phoneLink" href="tel:+79990000000" data-phone-link="">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.2c.5-.5 1.3-.5 1.8 0l2.6 2.7c.4.4.4 1 0 1.4l-1.3 1.3c.9 1.9 2.5 3.4 4.5 4.3l1.3-1.3c.4-.4 1-.4 1.4 0l2.7 2.6c.5.5.5 1.3 0 1.8l-1.8 1.8c-.6.6-1.5.9-2.4.7-6.9-1.8-12.6-7.5-14.4-14.4-.2-.9.1-1.8.7-2.4l1.9-1.9z" fill="currentColor" /></svg>
-        <span id="phoneText">+7 (999) 000-00-00</span>
+        <span id="phoneText" data-phone-text="">+7 (999) 000-00-00</span>
       </a>
       <button class="btn btn-primary btn-small" id="headerCta" type="button">Записаться</button>
       <button class="burger" id="burger" type="button" aria-expanded="false" aria-label="Открыть меню" aria-controls="mainNav"><span></span><span></span><span></span></button>
@@ -314,7 +317,7 @@
   <section class="hero">
     <div class="wrap grid">
       <div>
-        <span class="eyebrow">Стрижки · Маникюр · Ресницы</span>
+        <span class="eyebrow">Салон красоты · Стрижки · Маникюр · Ресницы</span>
         <h1>Красота, к которой <em>хочется возвращаться</em></h1>
         <p class="sub">Студия PION — мягкая атмосфера, опытные мастера и аккуратное выполнение. Популярные женские стрижки, маникюр и уход за ресницами — всё в одном месте.</p>
         <div class="hero-actions">
@@ -426,26 +429,7 @@
         <h2>Ваши мастера</h2>
         <p>Каждому направлению — свой специалист.</p>
       </div>
-      <div class="masters reveal">
-        <div class="master">
-          <div class="avatar" style="background:linear-gradient(150deg,#E991B0,#B0446A)" aria-hidden="true">А</div>
-          <h3>Анна</h3>
-          <div class="role">Стрижки</div>
-          <p>Стилист по женским стрижкам: каскады, каре, боб и обновления челки.</p>
-        </div>
-        <div class="master">
-          <div class="avatar" style="background:linear-gradient(150deg,#EDB6C6,#C85E82)" aria-hidden="true">М</div>
-          <h3>Мария</h3>
-          <div class="role">Маникюр</div>
-          <p>Классический и аппаратный маникюр, гель-лак, дизайн и коррекция.</p>
-        </div>
-        <div class="master">
-          <div class="avatar" style="background:linear-gradient(150deg,#D2648A,#8A2D50)" aria-hidden="true">К</div>
-          <h3>Ксения</h3>
-          <div class="role">Ресницы</div>
-          <p>Ламинирование, ботокс и коррекция ресниц, подбор объёма.</p>
-        </div>
-      </div>
+      <div class="masters reveal" id="mastersGrid"></div>
     </div>
   </section>
 
@@ -481,6 +465,12 @@
             <span class="chev" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#B0446A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg></span></button>
           <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-inner">Да, постоянным клиентам — 5% скидка на любые услуги. Отметка ставится автоматически при записи.</div></div>
         </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+            Вы парикмахерская или салон красоты?
+            <span class="chev" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="#B0446A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg></span></button>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-inner">PION — салон красоты и парикмахерская в одном месте. Если вы искали, где постричься, сделать маникюр или уход за ресницами, — у нас можно комплексно позаботиться о себе за один визит.</div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -496,9 +486,9 @@
         </div>
         <div class="contact-card">
           <h3>Контакты</h3>
-          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.2c.5-.5 1.3-.5 1.8 0l2.6 2.7c.4.4.4 1 0 1.4l-1.3 1.3c.9 1.9 2.5 3.4 4.5 4.3l1.3-1.3c.4-.4 1-.4 1.4 0l2.7 2.6c.5.5.5 1.3 0 1.8l-1.8 1.8c-.6.6-1.5.9-2.4.7-6.9-1.8-12.6-7.5-14.4-14.4-.2-.9.1-1.8.7-2.4l1.9-1.9z" fill="#B0446A" /></svg><div><b>Телефон</b><a class="val" id="ctaPhone" href="tel:+79990000000">+7 (999) 000-00-00</a></div></div>
-          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c4.5-4.4 7-8 7-11.5A7 7 0 0 0 5 9.5C5 13 7.5 16.6 12 21z" stroke="#B0446A" stroke-width="1.7" stroke-linejoin="round" /><circle cx="12" cy="9.5" r="2.5" stroke="#B0446A" stroke-width="1.7" /></svg><div><b>Адрес</b><span class="val" id="ctaAddress">ул. Примерная, 12</span></div></div>
-          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#B0446A" stroke-width="1.7" /><path d="M12 7v5l3.2 2" stroke="#B0446A" stroke-width="1.7" stroke-linecap="round" /></svg><div><b>Часы</b><span class="val">Ежедневно 09:00 — 21:00</span></div></div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.2c.5-.5 1.3-.5 1.8 0l2.6 2.7c.4.4.4 1 0 1.4l-1.3 1.3c.9 1.9 2.5 3.4 4.5 4.3l1.3-1.3c.4-.4 1-.4 1.4 0l2.7 2.6c.5.5.5 1.3 0 1.8l-1.8 1.8c-.6.6-1.5.9-2.4.7-6.9-1.8-12.6-7.5-14.4-14.4-.2-.9.1-1.8.7-2.4l1.9-1.9z" fill="#B0446A" /></svg><div><b>Телефон</b><a class="val" id="ctaPhone" href="tel:+79990000000" data-phone-link="">+7 (999) 000-00-00</a></div></div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c4.5-4.4 7-8 7-11.5A7 7 0 0 0 5 9.5C5 13 7.5 16.6 12 21z" stroke="#B0446A" stroke-width="1.7" stroke-linejoin="round" /><circle cx="12" cy="9.5" r="2.5" stroke="#B0446A" stroke-width="1.7" /></svg><div><b>Адрес</b><span class="val" id="ctaAddress" data-address="">ул. Примерная, 12</span></div></div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#B0446A" stroke-width="1.7" /><path d="M12 7v5l3.2 2" stroke="#B0446A" stroke-width="1.7" stroke-linecap="round" /></svg><div><b>Часы</b><span class="val" data-hours="">Ежедневно 09:00 — 21:00</span></div></div>
         </div>
       </div>
     </div>
@@ -526,7 +516,8 @@
         <p style="margin:10px 0 0;font-size:.92rem"><a href="#top" id="footerCta">Записаться</a></p>
       </div>
     </div>
-    <p class="small">© 2026 PION · Контакты, цены и имена мастеров — демонстрационные данные.</p>
+    <p class="footer-seo">PION — салон красоты и парикмахерская: женские стрижки, маникюр и уход за ресницами. Ищете, где постричься? Запишитесь онлайн или по телефону — подскажем свободное время и мастера.</p>
+    <p class="small">© 2026 <span id="footerBrand">PION</span> · <span id="footerNote">Контакты, цены и имена мастеров — демонстрационные данные.</span></p>
   </div>
 </footer>
 
@@ -595,14 +586,42 @@
 (function(){
   "use strict";
 
-  /* ---------- Demo data (placeholders) ---------- */
+  /* ==========================================================
+     НАСТРОЙКИ САЛОНА — меняйте данные в этом блоке.
+     После замены демо-данных на реальные поставьте demo: false.
+     ========================================================== */
   var SALON = {
     name: "PION",
-    phone: "+7 (999) 000-00-00",
-    phoneHref: "tel:+79990000000",
-    address: "ул. Примерная, 12",
-    hours: "Ежедневно 09:00 — 21:00"
+    phone: "+7 (999) 000-00-00",        // телефон в любом формате: +7..., 8...
+    address: "ул. Примерная, 12",        // адрес салона
+    hours: "Ежедневно 09:00 — 21:00",    // часы работы (укажите две цифры времени)
+    demo: true                           // true — показывать пометку «демо-данные»
   };
+
+  // Мастера: имя, направление, описание, услуги мастера и цвет аватара
+  var MASTERS = [
+    {
+      name: "Анна",
+      role: "Стрижки",
+      desc: "Стилист по женским стрижкам: каскады, каре, боб и обновление чёлки.",
+      services: ["Каре", "Боб", "Каскад", "Шаги", "Удлинённое", "Пикси"],
+      color: "linear-gradient(150deg,#E991B0,#B0446A)"
+    },
+    {
+      name: "Мария",
+      role: "Маникюр",
+      desc: "Классический и аппаратный маникюр, гель-лак, дизайн и коррекция.",
+      services: ["Классический", "Аппаратный", "Комбинированный", "Гель-лак", "Дизайн ногтей"],
+      color: "linear-gradient(150deg,#EDB6C6,#C85E82)"
+    },
+    {
+      name: "Ксения",
+      role: "Ресницы",
+      desc: "Ламинирование, ботокс и коррекция ресниц, подбор объёма.",
+      services: ["Ламинирование", "Ботокс", "Коррекция", "Классика", "Объём"],
+      color: "linear-gradient(150deg,#D2648A,#8A2D50)"
+    }
+  ];
 
   var CATEGORIES = {
     haircuts: {
@@ -639,6 +658,66 @@
       ]
     }
   };
+
+  /* ---------- Подстановка данных салона из настроек ---------- */
+  function phoneHref(phone){
+    var d = String(phone).replace(/\D/g, "");
+    if (d.length === 11 && d.charAt(0) === "8") d = "7" + d.slice(1);
+    return "tel:+" + d;
+  }
+  document.querySelectorAll("[data-phone-link]").forEach(function(a){ a.href = phoneHref(SALON.phone); });
+  document.querySelectorAll("[data-phone-text]").forEach(function(e){ e.textContent = SALON.phone; });
+  document.querySelectorAll("[data-address]").forEach(function(e){ e.textContent = SALON.address; });
+  document.querySelectorAll("[data-hours]").forEach(function(e){ e.textContent = SALON.hours; });
+  var footerBrand = document.getElementById("footerBrand");
+  var footerNote = document.getElementById("footerNote");
+  if (footerBrand) footerBrand.textContent = SALON.name;
+  if (footerNote && SALON.demo === false) footerNote.textContent = "Все права защищены.";
+
+  /* ---------- Мастера и их услуги из настроек ---------- */
+  var mastersGrid = document.getElementById("mastersGrid");
+  if (mastersGrid) {
+    mastersGrid.innerHTML = MASTERS.map(function(m){
+      var initial = (m.name || "?").trim().charAt(0).toUpperCase();
+      var color = m.color || "linear-gradient(150deg,#E991B0,#B0446A)";
+      return '<div class="master">' +
+        '<div class="avatar" style="background:' + color + '" aria-hidden="true">' + initial + '</div>' +
+        '<h3>' + m.name + '</h3>' +
+        '<div class="role">' + m.role + '</div>' +
+        '<p>' + m.desc + '</p>' +
+        (m.services && m.services.length ? '<div class="services-line"><b>Услуги мастера:</b> ' + m.services.join(", ") + '</div>' : '') +
+      '</div>';
+    }).join("");
+  }
+
+  /* ---------- Микроразметка Schema.org из настроек ---------- */
+  (function(){
+    var el = document.getElementById("ld-json");
+    if (!el) return;
+    var canon = document.querySelector('link[rel="canonical"]');
+    var base = canon && canon.href ? canon.href.replace(/\/?$/, "/") : (location.origin + "/");
+    var offers = [];
+    Object.keys(CATEGORIES).forEach(function(key){
+      CATEGORIES[key].items.forEach(function(it){
+        offers.push({ "@type": "Offer", itemOffered: { "@type": "Service", name: it.name }, price: String(it.price), priceCurrency: "RUB" });
+      });
+    });
+    var hm = /(\d{1,2}:\d{2})[^\d]*?(\d{1,2}:\d{2})/.exec(SALON.hours);
+    var ld = {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "name": SALON.name,
+      "description": "Студия красоты: популярные женские стрижки, маникюр и уход за ресницами.",
+      "url": base,
+      "image": base + "og-cover.jpg",
+      "telephone": SALON.phone,
+      "priceRange": "₽₽",
+      "address": { "@type": "PostalAddress", "streetAddress": SALON.address, "addressCountry": "RU" },
+      "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": hm ? hm[1] : "09:00", "closes": hm ? hm[2] : "21:00" }],
+      "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Услуги студии красоты " + SALON.name, "itemListElement": offers }
+    };
+    el.textContent = JSON.stringify(ld, null, 2);
+  })();
 
   /* ---------- Elements ---------- */
   var header = document.getElementById("siteHeader");
